@@ -91,10 +91,6 @@ const config: Config = {
                 
             ],
         },
-        footer: {
-            style: 'dark',
-            copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
-        },
         prism: {
             theme: prismThemes.github,
             darkTheme: prismThemes.dracula,

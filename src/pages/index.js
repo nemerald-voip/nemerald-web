@@ -56,7 +56,7 @@ export default function Home() {
                                     to="/contacts"
                                     className="rounded-full bg-brand-fill px-6 py-2.5 text-sm font-semibold text-gray-900 shadow-sm hover:bg-brand-fill-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F08439] transition-colors 2xl:px-8 2xl:py-3.5 2xl:text-base"
                                 >
-                                    Book a Demo
+                                    Request a Demo
                                 </Link>
                                 {/* Updated to link to Pricing page */}
                                 <Link
